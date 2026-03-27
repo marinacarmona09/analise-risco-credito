@@ -8,7 +8,7 @@ O modelo utiliza dados de clientes para treinar modelos de classificação e rea
 
 Praticar conceitos de análise de dados e machine learning, aplicando técnicas de classificação para prever o score de crédito de clientes com base em seus dados.
 
-Este projeto foi desenvolvido para fins educacionais, como exercício de aprendizado em modelagem preditiva e análise de dados.
+Este projeto foi desenvolvido para fins educacionais, como exercício de aprendizado em análise de dados.
 
 ## Tecnologias utilizadas
 
