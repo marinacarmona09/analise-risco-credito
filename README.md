@@ -36,11 +36,11 @@ O projeto realiza as seguintes etapas:
 ## Estrutura do projeto
 analise-risco-credito
 
-`projeto_credito.ipynb`
-`clientes.csv`
-`novos_clientes.csv`
-`requirements.txt`
-`README.md`
+- `projeto_credito.ipynb`
+- `clientes.csv`
+- `novos_clientes.csv`
+- `requirements.txt`
+- `README.md`
 
 ## Como executar o projeto
 
